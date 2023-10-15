@@ -20,15 +20,15 @@ understanding and using **ClashJ** effectively.
 
 **Get started with ClashJ in minutes!** Just follow these simple steps:
 
-1. **Install ClashJ:** Add ClashJ as a dependency in your project with [Gradle](Getting-Started.md#gradle) or [Maven](Getting-Started.md#maven).
+1. **Install ClashJ:** Add ClashJ as a dependency in your project with [Gradle](https://github.com/MaicolAntali/clashJ/wiki/Getting-Started#gradle) or [Maven](https://github.com/MaicolAntali/clashJ/wiki/Getting-Started#maven).
 
-2. **Write Your First Code:** Use a simple [code example](Getting-Started.md#usage-example) to fetch player and clan information.
+2. **Write Your First Code:** Use a simple [code example](https://github.com/MaicolAntali/clashJ/wiki/Getting-Started#usage-example) to fetch player and clan information.
 
 3. **Explore the Documentation:** Find detailed information in our [Documentation](Documentation.md).
 
 ## Explore the Wiki
 
-- [📖 Documentation](Documentation.md): Dive deep into ClashJ's features and functionality.
+- [🤖 Code Examples](https://github.com/MaicolAntali/clashJ/wiki/Getting-Started#usage-example): Usage examples demonstrates how to use ClashJ 
 
 - [🎮 Event System](Event-System.md): Discover how you can react to in-game events with the upcoming event system.
 
