@@ -24,16 +24,13 @@ understanding and using **ClashJ** effectively.
 
 2. **Write Your First Code:** Use a simple [code example](https://github.com/MaicolAntali/clashJ/wiki/Getting-Started#usage-example) to fetch player and clan information.
 
-3. **Explore the Documentation:** Find detailed information in our [Documentation](Documentation.md).
-
 ## Explore the Wiki
+
+- [🆕 Getting Started](https://github.com/MaicolAntali/clashJ/wiki/Getting-Started): start using ClashJ.
 
 - [🤖 Code Examples](https://github.com/MaicolAntali/clashJ/wiki/Getting-Started#usage-example): Usage examples demonstrates how to use ClashJ 
 
-- [🎮 Event System](Event-System.md): Discover how you can react to in-game events with the upcoming event system.
-
-- [🤝 Contributing](Contributing.md): Contribute to ClashJ and become a part of our growing community.
-
+- [🎮 Event System](https://github.com/MaicolAntali/clashJ/wiki/Event-System): Discover how you can react to in-game events with the upcoming event system.
 
 ##  Disclaimer
 
