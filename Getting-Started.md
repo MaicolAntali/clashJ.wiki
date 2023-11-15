@@ -15,7 +15,7 @@ To start using ClashJ, you'll need Java 17 or higher. Follow these simple steps:
 2. Add ClashJ as a dependency:
    ```gradle
    dependencies {
-      implementation 'com.github.MaicolAntali:clashJ:main-SNAPSHOT'
+      implementation 'com.github.MaicolAntali:clashJ:1.0.1'
    }
    ```
 
@@ -36,7 +36,7 @@ To start using ClashJ, you'll need Java 17 or higher. Follow these simple steps:
      <dependency>
        <groupId>com.github.MaicolAntali</groupId>
        <artifactId>clashJ</artifactId>
-       <version>main-SNAPSHOT</version>
+       <version>1.0.1</version>
      </dependency>
    ```
 
