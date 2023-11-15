@@ -50,6 +50,9 @@ fun main() = runBlocking {
     // Build a client with the default options
     val client = ClientBuilder("email", "password").buildClient()
 
+    // Login into the Clash of Clans developer website
+    client.login()
+
     // Retrieve player info
     val player = client.getPlayer("#tag").await()
     println("Name: ${player.name}, TH lvl: ${player.townHallLevel}")
