@@ -48,7 +48,7 @@ This simple usage example demonstrates how to use ClashJ to retrieve player and 
 ```kotlin
 fun main() = runBlocking {
     // Build a client with the default options
-    val client = ClientBuilder("email", "password").buildClient()
+    val client = Client("email", "password")
 
     // Login into the Clash of Clans developer website
     client.login()
@@ -68,7 +68,7 @@ This event usage example showcases how to set up event monitoring with ClashJ. I
 
 ```kotlin
 fun main() = runBlocking {
-    val eventClient = ClientBuilder("email", "password").buildEventClient()
+    val eventClient = EventClient("email", "password")
 
     // Add player and clan to monitored events
     eventClient.addPlayerToMonitoredEvent("#playerTag")
