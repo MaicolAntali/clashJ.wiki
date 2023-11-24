@@ -2,6 +2,8 @@
 
 To start using ClashJ, you'll need Java 17 or higher. Follow these simple steps:
 
+_Note: You have to replace `LAST_VERSION` with the current last version._
+
 ## Gradle
 
 1. Add JitPack repository to your `build.gradle`:
@@ -15,7 +17,7 @@ To start using ClashJ, you'll need Java 17 or higher. Follow these simple steps:
 2. Add ClashJ as a dependency:
    ```gradle
    dependencies {
-      implementation 'com.github.MaicolAntali:clashJ:1.0.1'
+      implementation 'com.github.MaicolAntali:clashJ:LAST_VERSION'
    }
    ```
 
@@ -36,7 +38,7 @@ To start using ClashJ, you'll need Java 17 or higher. Follow these simple steps:
      <dependency>
        <groupId>com.github.MaicolAntali</groupId>
        <artifactId>clashJ</artifactId>
-       <version>1.0.1</version>
+       <version>LAST_VERSION</version>
      </dependency>
    ```
 
