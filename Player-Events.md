@@ -11,11 +11,8 @@ Player events in ClashJ include a range of in-game activities. Register callback
 | ⚔️ `WarPreference`            | Event fires when a player's war preference changes.                                             |
 | 🎯 `AttackWins`               | Event fires when a player's number of attacks wins changes.                                     |
 | 🛡️ `DefenseWins`             | Event fires when a player's number of defense wins changes.                                     |
-| 🏆 `VersusTrophies`           | Event fires when a player's number of versus trophies changes.                                  |
-| 🥇 `BestVersusTrophies`       | Event fires when a player's best versus trophies change.                                        |
 | 🏠 `TownHallLevel`            | Event fires when a player's Town Hall level changes.                                            |
 | 🔫 `TownHallWeaponLevel`      | Event fires when a player's Town Hall weapon level changes.                                     |
-| ⚔️ `VersusBattleWins`         | Event fires when a player's number of Versus Battle wins changes.                               |
 | 🏅 `LegendStatistics`         | Event fires when a player's Legend statistics change.                                           |
 | 🛡️ `Troops`                  | Event fires when new troops become available or existing spells level up in a player's profile. |
 | 🦸 `Heroes`                   | Event fires when new heroes become available or existing heroes level up in a player's profile. |
