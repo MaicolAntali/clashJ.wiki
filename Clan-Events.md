@@ -19,10 +19,8 @@ Clan events capture changes in clan membership, war leagues, and other activitie
 | 👨‍👩‍👧‍👦 `IsFamilyFriendly`   | Event fires when the clan's family-friendly status changes.                  |
 | 🏆 `RequiredTrophies`            | Event fires when the required trophies to join the clan changes.             |
 | 🏆 `RequiredBuilderBaseTrophies` | Event fires when the required Builder Base trophies to join the clan change. |
-| 🏆 `RequiredVersusTrophies`      | Event fires when the required Versus Trophies to join the clan change.       |
 | 🔓 `IsWarLogPublic`              | Event fires when the clan's war log visibility changes (public or private).  |
 | 🏆 `ClanBuilderBasePoints`       | Event fires when the clan's Builder Base points change.                      |
-| 🏆 `ClanVersusPoints`            | Event fires when the clan's Versus Points change.                            |
 | 🏆 `ClanCapitalPoints`           | Event fires when the clan's Clan Capital points change.                      |
 | 🏷️ `Labels`                     | Event fires when the clan's labels change.                                   |
 | 🌍 `Location`                    | Event fires when the clan's location changes.                                |
